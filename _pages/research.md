@@ -163,14 +163,7 @@ _styles: >
         evidence from the Toronto real estate market.
       </div>
     </details>
-    <div class="paper-links">
-      <a
-        href="https://irisazhou.github.io/papers/AskingPriceWP.pdf"
-        target="_blank"
-        class="paper-btn"
-        >PDF</a
-      >
-    </div>
+    <p class="paper-meta"><em>Significantly Updated! Draft available upon request.</em></p>
   </div>
 </div>
 
