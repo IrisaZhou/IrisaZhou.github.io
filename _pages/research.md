@@ -26,7 +26,7 @@ _styles: >
   </div>
   <div class="paper-info">
     <p class="paper-title">Learning the Major-Industry Mismatch</p>
-    <p class="paper-meta">Updated Draft: Jan 2026</p>
+    <p class="paper-meta">Updated Draft: Dec 2026</p>
     <p class="paper-meta">
       Presented at: CES NA (2025), CEA (2025), University of Toronto (2025)
     </p>
@@ -34,32 +34,31 @@ _styles: >
       <summary>Abstract</summary>
       <div class="abstract-body">
         How do information frictions distort the choices of college majors and
-        industries? This paper argues that uncertainty about an individual's
-        major-industry fit is a primary driver of mismatch and earnings
-        dispersion among skilled workers. Using confidential Canadian
-        administrative data linking education and employment histories, I
-        establish three key facts. Firstly, mismatched individuals switch
-        industries more. Secondly, on-the-job learning about major-industry
-        match partially resolves the uncertainty. Thirdly, using a natural
-        experiment that leverages LinkedIn's entry into Canada, I confirm that
-        more information reduces mismatch. To quantify the aggregate
-        consequences of these frictions, I develop a life-cycle directed search
-        model with Bayesian learning where multidimensional skill individuals
-        choose majors, industries, and climb the job ladder within an industry.
-        The model is estimated to the Canadian economy and is consistent with
-        the empirical facts. Imperfect information steers graduates to suboptimal
-        majors, industries, and rungs on that ladder. Unresolved uncertainty
-        about outside options, combined with search frictions, makes mismatch
-        persistent. The model reveals that information frictions reduce average
-        output by 25% at labor market entry. Counterfactuals show that improving
-        the efficiency of this learning process not only raises aggregate output
-        but also triggers a significant reallocation of talent, as majors with
-        higher career uncertainty become more attractive.
+        industries? Individuals face uncertainty about their major-industry fit
+        due to information frictions. This paper argues that such uncertainty is
+        a primary driver of mismatch and earnings dispersion among skilled
+        workers. Using Canadian administrative data linking education and
+        employment histories, I establish two key facts from the data. First,
+        using a natural experiment leveraging LinkedIn’s entry into Canada, I
+        confirm that improved information access reduces mismatch. Second,
+        on-the-job learning about major-industry match partially resolves
+        uncertainty. To quantify the aggregate consequences of information
+        frictions, I develop and estimate a life-cycle directed search model with
+        Bayesian learning where individuals with multidimensional skills choose
+        majors, industries, and climb the job ladder within an industry.
+        Graduates face information frictions in their major-industry fit and take
+        time to learn about the fit. Calibrated to the Canadian economy, this
+        model replicates key empirical facts. The model reveals that information
+        frictions reduce productivity by 25% at labor market entry. At
+        steady-state, revealing information raises output by about 10%.
+        Counterfactuals show that accelerating the learning process not only
+        raises aggregate output but also triggers a significant reallocation of
+        talent toward high-uncertainty majors as they become more attractive.
       </div>
     </details>
     <div class="paper-links">
       <a
-        href="https://irisazhou.github.io/papers/public_version.pdf"
+        href="{{ '/papers/Zhou_JMP_261228.pdf' | relative_url }}"
         target="_blank"
         class="paper-btn"
         >PDF</a
