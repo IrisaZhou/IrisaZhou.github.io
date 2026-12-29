@@ -58,7 +58,7 @@ _styles: >
     </details>
     <div class="paper-links">
       <a
-        href="{{ '/papers/Zhou_JMP_261228.pdf' | relative_url }}"
+        href="{{ '/assets/papers/Zhou_JMP_261228.pdf' | relative_url }}"
         target="_blank"
         class="paper-btn"
         >PDF</a
